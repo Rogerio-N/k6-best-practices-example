@@ -11,7 +11,7 @@ The goal of this repository is to create an example for a smoke test using k6 to
 
 The idea behind the Grafana guideline is to create a project that is easier to maintain and easy to expand with new test types or other requirements
 
-1 - The flow starts with the test folder, here is going to have the files related to the test that k6 will execute. So if you want to create an stress test and a avarage load test they will be separeted in different files here. In this example is the `smoke-read-tools-v1.ts`
+1 - The flow starts with the test folder, here is going to have the files related to the test that k6 will execute. So if you want to create an stress test and a avarage load test they will be separeted in different files here. In this example is the `smoke-read-tools-v1.ts`  
 Ps: The test file is the shell for the k6 script, so it should only contain the configurations related to k6
 
 2 - After that, the test file will import all the necessary files to create the k6 configuration as the thresholds that are going to be validated and the scenarios. This configuration files are going to be imported based on the environment used in the test
